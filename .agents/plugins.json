@@ -1,0 +1,11 @@
+{
+  "entries": [
+    {
+      "path": "../core-agents/plugins",
+      "include_only": [
+        "core-foundation",
+        "dept-frontend"
+      ]
+    }
+  ]
+}
